@@ -10,6 +10,7 @@ load_dotenv(dotenv_path=_ENV_PATH, override=False)
 
 
 def build_foundry_client() -> OpenAI:
+    """Microsoft Foundry / Azure OpenAI プロジェクト向けクライアントを生成する。"""
     base_url = os.environ["AZURE_OPENAI_BASE_URL"]
     api_key = os.environ.get("AZURE_OPENAI_API_KEY")
 

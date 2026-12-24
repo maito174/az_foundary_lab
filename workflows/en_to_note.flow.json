@@ -1,0 +1,24 @@
+{
+  "name": "az_en_to_obsidian_note",
+  "version": "0.3.0",
+  "steps": [
+    {
+      "id": "step1_en_clean",
+      "role": "clean_en",
+      "enabled": true,
+      "instruction": "Clean up the English exam question and choices while keeping API/service names intact."
+    },
+    {
+      "id": "step2_ja_translate",
+      "role": "translate_ja",
+      "enabled": true,
+      "instruction": "Translate into natural Japanese for AI-103 study. Keep Microsoft Foundry Agent Service and choices A/B/C clear."
+    },
+    {
+      "id": "step3_ai_explain",
+      "role": "explain_ja",
+      "enabled": true,
+      "instruction": "Explain the best choice briefly, why the other options fall short, and one exam takeaway."
+    }
+  ]
+}

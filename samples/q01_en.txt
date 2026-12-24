@@ -1,0 +1,6 @@
+Q. You are building a customer support agent using Microsoft Foundry Agent Service.
+Which approach should you use to preserve the complete history of past interactions
+and tool outputs when resuming the conversation several days later?
+A. Save only the final response and prepend it to the next request
+B. Enable memory summarization
+C. Save the conversation ID and specify the same ID in subsequent requests
